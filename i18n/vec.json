@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apifeatureusage": "Uxo de łe funsion API",
+	"apifeatureusage-desc": "Otien un riepìłogo dei uxi rejistrà de łe funsion API par un user agent",
+	"apifeatureusage-elasticsearch-error": "Eror de Elasticsearch: $1",
+	"apifeatureusage-legend": "Uxo de łe funsion API",
+	"apifeatureusage-agent-label": "User agent:",
+	"apifeatureusage-startdate-label": "Data de inisio:",
+	"apifeatureusage-enddate-label": "Data de fine:",
+	"apifeatureusage-submit": "Otien i dati",
+	"apifeatureusage-no-indexes": "No ghe xe dati disponìbiłi par l'intervało de date spesifegà.",
+	"apifeatureusage-missing-indexes": "No ghe xe dati disponìbiłi par na parte de l'intervało de date spesifegà.",
+	"apifeatureusage-warnings": "Ocio: $1",
+	"apifeatureusage-column-feature": "Funsion",
+	"apifeatureusage-column-date": "Data",
+	"apifeatureusage-column-uses": "Uxi",
+	"apifeatureusage-deprecation-help": "Dòpara [[Special:ApiFeatureUsage]] par vardar l'uxo de funsion deprecae da parte de ła to apłicasion."
+}
