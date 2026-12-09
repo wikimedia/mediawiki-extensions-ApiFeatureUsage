@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"apifeatureusage-startdate-label": "ಆರಂಭದ ದಿನಾಂಕ:",
-	"apifeatureusage-enddate-label": "ಮುಕ್ತಾಯದ ದಿನಾಂಕ:"
+	"apifeatureusage-enddate-label": "ಮುಕ್ತಾಯದ ದಿನಾಂಕ:",
+	"apifeatureusage-column-date": "ದಿನಾಂಕ"
 }
