@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-query+featureusage-summary": "Otien un riepìłogo dei uxi rejistrà de łe funsion API par un user agent.",
+	"apihelp-query+featureusage-param-start": "Inisio de l'intervało de date da interogar.",
+	"apihelp-query+featureusage-param-end": "Fine de l'intervało de date da interogar.",
+	"apihelp-query+featureusage-param-agent": "User agent da interogar. Se no'l xe spesifegà, vien interrogà cueło de ła richiesta.",
+	"apihelp-query+featureusage-param-features": "Se spesifegà, restituise i detaji de ste funsion soło.",
+	"apihelp-query+featureusage-example-simple": "Interoga l'uxo de łe funsion par el user agent corente",
+	"apierror-apifeatureusage-emptyagent": "Inposìbiłe interogar un user agent vodo."
+}
