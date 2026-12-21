@@ -1,0 +1,14 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-query+featureusage-summary": "ہک ورتݨ آلا ایجنٹ کیتے لاگ کیتیاں ڳئیاں API خصوصیت استعمالاں دا خلاصہ گھنو۔",
+	"apihelp-query+featureusage-param-start": "پچھݨ کیتے تریخ حد دی شروعات۔",
+	"apihelp-query+featureusage-param-end": "پچھݨ کیتے تریخ حد دا خاتمہ۔",
+	"apihelp-query+featureusage-param-agent": "پچھݨ کیتے ورتݨ آلا ایجنٹ۔ جے متعین نہ کیتا ونڄے تاں، درخواست وچ ایجنٹ پچھیا ویسی۔",
+	"apihelp-query+featureusage-param-features": "جے متعین کیتا ونڄے تاں، صرف ایں خصوصیات بارے تفصیلاں واپس کرو۔",
+	"apihelp-query+featureusage-example-simple": "موجودہ ورتݨ آلا ایجنٹ کیتے خصوصیت استعمال پچھو",
+	"apierror-apifeatureusage-emptyagent": "ہک خالی ورتݨ آلا ایجنٹ کائنی پچھیا ونڄ سڳدا۔"
+}

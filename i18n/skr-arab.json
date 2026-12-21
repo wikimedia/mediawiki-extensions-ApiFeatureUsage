@@ -1,0 +1,22 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apifeatureusage": "API خصوصیت استعمال",
+	"apifeatureusage-desc": "ہک ورتݨ آلا ایجنٹ کیتے لاگ کیتیاں ڳئیاں API خصوصیت استعمالاں دا خلاصہ گھنو",
+	"apifeatureusage-elasticsearch-error": "Elasticsearch خرابی: $1",
+	"apifeatureusage-legend": "API خصوصیت استعمال",
+	"apifeatureusage-agent-label": "ورتݨ آلا ایجنٹ:",
+	"apifeatureusage-startdate-label": "شروع کرݨ دی تریخ:",
+	"apifeatureusage-enddate-label": "ختم تھیوݨ دی تریخ:",
+	"apifeatureusage-submit": "ڈیٹا گھنو",
+	"apifeatureusage-no-indexes": "متعین تریخ حد کیتے کوئی ڈیٹا دستیاب کائنی۔",
+	"apifeatureusage-missing-indexes": "متعین تریخ حد دے حصے کیتے کوئی ڈیٹا دستیاب کائنی۔",
+	"apifeatureusage-warnings": "تنبیہ: $1",
+	"apifeatureusage-column-feature": "خصوصیت",
+	"apifeatureusage-column-date": "تریخ",
+	"apifeatureusage-column-uses": "استعمال",
+	"apifeatureusage-deprecation-help": "اپݨی درخواست راہیں ختم کیتیاں ڳئیاں خصوصیات دا استعمال ݙیکھݨ کیتے [[Special:ApiFeatureUsage]] ورتو۔"
+}
